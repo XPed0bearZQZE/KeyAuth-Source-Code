@@ -1,8 +1,9 @@
 # KeyAuth Source Code -> Please star :star2:
 
-NOTE! AS OF JANUARY 29th, 2024 - THIS REPOSITORY IS NO LONGER BEING UPDATED!
+> [!WARNING]  
+> AS OF JANUARY 29th, 2024 - THIS REPOSITORY IS NO LONGER BEING UPDATED!
 
-KeyAuth is an open source authentication system with cloud-hosted subscriptions available aswell https://keyauth.cc
+[KeyAuth](https://keyauth.win) is an open source authentication system with [cloud-hosted subscriptions](https://keyauth.win/app/?page=upgrade) available as well.
 <br>
 *You're not allowed to sell KeyAuth. source made avaliable only for you to use*
 
@@ -12,7 +13,7 @@ To submit a suggestion or a bug, please go to https://keyauth.cc/app/?page=forms
 [![Telegram Chat](https://img.shields.io/endpoint?color=neon&style=flat-square&url=https%3A%2F%2Ftg.sumanjay.workers.dev%2Fkeyauth)](https://t.me/KeyAuth)
 [![Twitter](https://img.shields.io/twitter/follow/KeyAuth?cacheSeconds=3600)](https://twitter.com/KeyAuth)
 
-[![Screenshot](https://i.imgur.com/rige1nM.png)](https://keyauth.cc)
+[![Screenshot](https://cdn.keyauth.cc/v3/imgs/Screenshot%20from%202025-07-04%2012-07-30.png)](https://keyauth.cc)
 
 ## Bugs ##
 
@@ -45,11 +46,9 @@ Thank you for your compliance, we work hard on the development of KeyAuth and do
 - Redis
 - PHP
 
-No setup support given to non-enterprise users. However for $79.99 you can purchase access to the source code of paid features (developer and seller plan features), setup support one-on-one with the Founder of KeyAuth, and a tutorial video on how to host KeyAuth for 100% free forever (good preformance & secure also) 
+No setup support given to non-enterprise users. However for $79.99 you can purchase access to the source code of paid features (developer and seller plan features), setup support 1-on-1 with the owner of KeyAuth, and a tutorial video on how to host KeyAuth for 100% free forever (good preformance & secure also) 
 
-Purchase enterprise today --> https://keyauth.mysellix.io/product/6361c20e415e9
-
-Some pages such as the API endpoint that upgrades users after they purchase a subscription have been omitted to prevent violation of the license (No Commercial Access Allowed)
+Purchase enterprise today --> https://keyauth.win/app/?page=upgrade
 
 ## Updates ##
 
